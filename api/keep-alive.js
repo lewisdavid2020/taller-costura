@@ -1,7 +1,3 @@
-// Ping diario para evitar que Supabase pause el proyecto por inactividad.
-// Consulta una tabla pública con la anon key (la misma que ya viaja en el
-// frontend), lo que genera actividad real en la base de datos.
-//
 // Variables opcionales en Vercel:
 //   SUPABASE_URL       (por defecto, la del proyecto)
 //   SUPABASE_ANON_KEY  (por defecto, la del proyecto)
